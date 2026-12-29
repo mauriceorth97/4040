@@ -1,0 +1,39 @@
+/* Farben wie in der App */
+:root{--violett:#6652f5;--pink:#f0207f;--limette:#c7ff40;--tinte:#1f1548;--leise:#5d5585;--papier:#fff;--linie:#ddd8f7}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papier);color:var(--tinte);font:1.0625rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:#4a35d9;text-underline-offset:.18em}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--violett);outline-offset:3px;border-radius:4px}
+.spalte{width:min(100% - 2.5rem,40rem);margin-inline:auto}
+
+/* Anzeigetafel: oben Gegner, unten du, wie auf der Uhr */
+.tafel{position:relative;color:#fff;font-family:ui-rounded,"SF Pro Rounded",system-ui,sans-serif}
+.feld{padding:1.5rem 0}
+.oben{background:var(--violett)}
+.unten{background:var(--pink)}
+.feld .spalte{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.feld p{margin:0;font-size:1.2rem;font-weight:700;line-height:1.35}
+.zahl{font-size:clamp(4.5rem,20vw,8rem);font-weight:900;line-height:.9;letter-spacing:-.03em}
+.baelle{position:absolute;inset:50% 0 auto;transform:translateY(-50%);pointer-events:none}
+.baelle .spalte{display:flex;justify-content:flex-end;gap:.7rem;padding-right:clamp(1.9rem,8.6vw,3.2rem)}
+.baelle i{width:1.5rem;height:1.5rem;border-radius:50%;background:var(--limette)}
+
+.kopf{display:flex;align-items:center;gap:.8rem;padding:1.1rem 0;font-weight:700}
+.kopf img{width:2.5rem;height:2.5rem;border-radius:.6rem}
+.kopf a{color:inherit;text-decoration:none}
+.kopf a.sprache{margin-left:auto;font-weight:400;text-decoration:underline}
+main{padding:1.5rem 0 3rem}
+h1{font-size:clamp(1.8rem,6vw,2.5rem);line-height:1.15;letter-spacing:-.02em;margin:1rem 0 .5rem;text-wrap:balance}
+h2{font-size:1.3rem;line-height:1.3;margin:2.4rem 0 .4rem}
+p,ul{margin:.6rem 0}
+ul{padding-left:1.2rem}
+li{margin:.35rem 0}
+.stand{color:var(--leise)}
+.kurz{border-left:.4rem solid var(--limette);padding:.2rem 0 .2rem 1rem;font-size:1.15rem}
+details{border-bottom:1px solid var(--linie)}
+details:first-of-type{border-top:1px solid var(--linie)}
+summary{cursor:pointer;padding:.9rem 0;font-weight:650}
+details p{margin:0 0 1rem}
+footer{border-top:1px solid var(--linie);padding:1.4rem 0 2.5rem;color:var(--leise)}
+footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem}
